@@ -31,7 +31,7 @@ jobs:
         volumes:
           - "/var/run/docker.sock:/var/run/docker.sock" 
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v6
         with:
           submodules: recursive
       - uses: dtolnay/rust-toolchain@master
